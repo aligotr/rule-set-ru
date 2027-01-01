@@ -21,3 +21,4 @@ vkuser.net
 userapi.com
 vk-cdn.net
 sberbank.com
+ggsel.net
